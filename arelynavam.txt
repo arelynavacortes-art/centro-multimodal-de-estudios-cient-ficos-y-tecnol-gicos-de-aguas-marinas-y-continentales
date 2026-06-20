@@ -1,0 +1,57 @@
+<!DOCTYPE HTML>
+<HTML Long="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport"content"width=device-width, nitial-escale=1.0>
+	<title>Mi primer Blog Escolar </title>
+
+	<style>
+		body {
+		     background-color:#121212;
+		     color:#ffffff;
+		     font-family:sans-serif;
+		     padding:20px;
+		)
+  hr {border :1px solid #333;}
+buton{
+	background-color: #00adb5;
+	color:white; :
+	border:none;
+	padding:10px 15px;
+	font-size:16px
+	border-radius :5px;
+	cusor:pointer;
+   )
+   </style>
+</head>
+<body>
+
+	<header>
+	    <h1>EL BLOG TECNOLOGICO DE LA TORTUGAS MARINAS</H1>
+	    <P>HOLA ELD IA DE HOY LES COMPARTIRE MI IDEA DE MI PROYECTO DE ACUACULTURA QUE TENDRA COMO TMA PRINCIPAL LAS TORTUGAS MARINAS EN ESPECIL LA TORTUGA LAUD . </P>
+	</HEARDER> 
+
+	<hr>
+
+	<main>
+
+		<article>
+		     <h2>Mi publicación:¡HOLA MUNDO! </h2>
+		     <p> <em> publicado el: 16 junio 2026</em></p>
+		       <p> ¡Bienvenidos a mi nuevo blog!Decidi las tortugas marinas para aprender de su morfología su estilo de vida y como se puede cultivar con el objetivo de mantenerlas vivas ya que no se puede hacer un comercio de ellas pr su alta añera de extinción ,aprendí que comían como estaba formada su estructura corporal y cual eran sus hábitos en la naturaleza y sus hábitos en un sistema.</p>
+		<article>
+	<hr>
+	
+	<article>
+		<H2> multimrdia e interactividad con mi blog </h2>
+		<p>aquí muestro como integrar un video de YouTube y elementos con los que los usuarios puedan interactuar directamente:</p>
+		<h3>mi video guía para HTML:</ h3>
+		<inframe width="100%" height="315" scr=
+
+
+
+
+
+   
+	
+
